@@ -6,6 +6,11 @@ Bionic's Mods from his Proto Client events!
 This works by modifying the ProtoClientAdapter Mod to allow use in singleplayer and LAN.
 ### ❗ Every Mod is directly sourced from Proto Client, so not every mod Bionic uses in his videos will be available here.❗
 
+## Instructions
+1. Download the Event Mods you want from the Releases page.
+2. Download the corresponding Adapter Mod: modifiedXX.X.X.jar.
+3. Enjoy !
+
 ## ⚠️ These Mods are straight from Proto Client which means they may not be allowed for use outside of Proto Client itself. ⚠️
 
 # USE AT YOUR OWN RISK! ❗
